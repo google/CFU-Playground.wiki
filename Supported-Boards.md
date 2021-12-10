@@ -22,20 +22,24 @@ You need to hold the button down when you plug it in to put it in loading mode.
 
 It took a bit of hacking to get CFU Playground to fit onto Fomu.   [The full story is here.](https://github.com/google/CFU-Playground/blob/main/proj/kws_micro_accel/DESIGN.md).
 
-Of the real accelerators, only `kws_micro_accel` fits.   If you want to try CFU Playground on Fomu, do this:
+However, due to some upstream changes, the KWS accelerator currently does **not** fit on Fomu, due to slight overuse of Logic Cells.  We expect to resolve this soon.  
 
-```
-# make sure your Fomu is ready for bootloading; power cycle if necessary
-cd proj/kws_micro_accel
-make TARGET=kosagi_fomu TTY=/dev/ttyACM0 clean prog load
-```
+In the mean time, you can run `proj/proj_template` or `proj/proj_template_v`, which have trivial (and unused) CFUs.
 
-You can also run `proj/proj_template` or `proj/proj_template_v`, which have trivial (and unused) CFUs.
+> ```
+> # make sure your Fomu is ready for bootloading; power cycle if necessary
+> cd proj/proj_template
+> make TARGET=kosagi_fomu TTY=/dev/ttyACM0 clean prog load
+> ```
+
 
 
 ## iCEBreaker
 
 iCEBreaker also uses the "Fomu" RISC-V variant.  It is limited as to what projects and models that it can run, same as Fomu above.
+However, the KWS accelerator and model **do** fit on iCEBreaker.
+
+Also, the `TTY=...` option is **not** needed with iCEBreaker.
 
 Often you will need to hit \<enter\> to see the interactive menu.
 
