@@ -16,7 +16,7 @@ make load
 
 You need to hold the button down when you plug it in to put it in loading mode.
 
-## iCEBreaker
+
 
 ## Fomu
 
@@ -27,5 +27,15 @@ Of the real accelerators, only `kws_micro_accel` fits.   If you want to try CFU 
 ```
 # make sure your Fomu is ready for bootloading; power cycle if necessary
 cd proj/kws_micro_accel
-make TARGET=kosagi_fomu clean prog load
+make TARGET=kosagi_fomu TTY=/dev/ttyACM0 clean prog load
 ```
+
+You can also run `proj/proj_template` or `proj/proj_template_v`, which have trivial (and unused) CFUs.
+
+
+## iCEBreaker
+
+iCEBreaker also uses the "Fomu" RISC-V variant.  It is limited as to what projects and models that it can run, same as Fomu above.
+
+Often you will need to hit \<enter\> to see the interactive menu.
+
