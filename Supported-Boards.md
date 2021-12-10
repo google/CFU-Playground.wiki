@@ -5,7 +5,8 @@ Because the 35T is the default board, you don't need to specify `TARGET`:
 
 ```
 cd proj/proj_template
-make prog load
+make prog
+make load
 ```
 
 
