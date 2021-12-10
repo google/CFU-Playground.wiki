@@ -1,4 +1,8 @@
-> ## Stuck?  Questions?  Visit us at <https://gitter.im/CFU-Playground/community>
+***
+
+**Stuck?  Questions?  Visit us at <https://gitter.im/CFU-Playground/community>**
+
+***
 
 
 ## Arty A7 35T/100T
