@@ -1,8 +1,8 @@
 Welcome to the CFU-Playground wiki!
 
-* Boards you can use with CFU Playground
+* [[Supported Boards]]
 
-* FAQ
+* [[FAQ]]
 
 
 Questions?   Find us at [https://gitter.im/CFU-Playground/community](https://gitter.im/CFU-Playground/community)
