@@ -54,7 +54,9 @@ Also, the `TTY=...` option is **not** needed with iCEBreaker.
 
 ```
 cd proj/kws_micro_accel
-make TARGET=1bitsquared_icebreaker clean prog load
+make TARGET=1bitsquared_icebreaker clean 
+make TARGET=1bitsquared_icebreaker prog 
+make TARGET=1bitsquared_icebreaker load
 ```
 
 Often you will need to hit \<enter\> to see the interactive menu.
