@@ -26,11 +26,21 @@ However, due to some upstream changes, the KWS accelerator currently does **not*
 
 In the mean time, you can run `proj/proj_template` or `proj/proj_template_v`, which have trivial (and unused) CFUs.
 
-> ```
-> # make sure your Fomu is ready for bootloading; power cycle if necessary
-> cd proj/proj_template
-> make TARGET=kosagi_fomu TTY=/dev/ttyACM0 clean prog load
-> ```
+```
+# make sure your Fomu is ready for bootloading; power cycle if necessary
+cd proj/proj_template
+make TARGET=kosagi_fomu clean
+make TARGET=kosagi_fomu TTY=/dev/ttyACM0 prog load
+```
+
+If you see this:
+```
+FileNotFoundError: [Errno 2] No such file or directory: '/dev/ttyACM0'
+```
+just try rerunning the load:
+```
+make TARGET=kosagi_fomu load
+```
 
 
 
