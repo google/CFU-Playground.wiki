@@ -1,3 +1,6 @@
+> ## Stuck?  Questions?  Visit us at <https://gitter.im/CFU-Playground/community>
+
+
 ## Arty A7 35T/100T
 
 The first and still best supported board.   There's plenty of fabric for your CFU and plenty of memory for your software.
