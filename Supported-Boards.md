@@ -48,9 +48,14 @@ make TARGET=kosagi_fomu load
 ## iCEBreaker
 
 iCEBreaker also uses the "Fomu" RISC-V variant.  It is limited as to what projects and models that it can run, same as Fomu above.
-However, the KWS accelerator and model **do** fit on iCEBreaker.
+However, the KWS accelerator (`proj/kws_micro_accel`) and model **do** fit on iCEBreaker.
 
 Also, the `TTY=...` option is **not** needed with iCEBreaker.
+
+```
+cd proj/kws_micro_accel
+make TARGET=1bitsquared_icebreaker clean prog load
+```
 
 Often you will need to hit \<enter\> to see the interactive menu.
 
