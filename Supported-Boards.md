@@ -31,7 +31,7 @@ It took a bit of hacking to get CFU Playground to fit onto Fomu.   [The full sto
 
 However, due to some upstream changes, the KWS accelerator currently does **not** fit on Fomu, due to slight overuse of Logic Cells.  We expect to resolve this soon.  
 
-In the mean time, you can run `proj/proj_template` or `proj/proj_template_v`, which have trivial (and unused) CFUs.
+In the meantime, you can run `proj/proj_template` or `proj/proj_template_v`, which have trivial (and unused) CFUs.
 The default pdti8 model can run in the Fomu RAM, or you can add one of these tinyML models by modifying the Makefile: `MLCOMMONS_TINY_V01_ANOMD`, `MLCOMMONS_TINY_V01_IMGC`, `MLCOMMONS_TINY_V01_KWS`.  `MLCOMMONS_TINY_V01_VWW` is too big and doesn't fit in Fomu's RAM.
 
 ```
