@@ -4,6 +4,11 @@
 
 ***
 
+Are you having difficulty connecting to your board?   If it's a new board and you've never connected to it,
+you may need to set up `udev` permissions by adding a file to `/etc/udev/rules.d/`.
+The exact contents of the file depend on your board.  Try googling "(your board name) udev".
+
+***
 
 ## Arty A7 35T/100T
 
