@@ -21,6 +21,17 @@ make prog
 make load
 ```
 
+If you have the **100T** version of the board, note that there is not a separate TARGET for that.   Instead, it is a _variant_ of the default TARGET.   You need to either add this on the `make` command line:
+```
+EXTRA_LITEX_ARGS='--variant=a7-100'
+```
+OR add this in the Makefile:
+```
+export EXTRA_LITEX_ARGS
+EXTRA_LITEX_ARGS += --variant=a7-100
+```
+In either case, if you're using other `EXTRA_LITEX_ARGS`, combine them appropriately.
+
 
 ## ULX3S
 
