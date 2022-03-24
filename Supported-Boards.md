@@ -24,7 +24,11 @@ make load
 
 ## ULX3S
 
+Use `TARGET=radiona_ulx3s`.
+
 ## OrangeCrab
+
+Use `TARGET=gsd_orangecrab`.
 
 You need to hold the button down when you plug it in, to put it into loading mode.
 
