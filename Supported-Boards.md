@@ -21,10 +21,12 @@ make prog
 make load
 ```
 
-If you have the **100T** version of the board, note that there is not a separate TARGET for that.   Instead, it is a _variant_ of the default TARGET.   You need to either add this on the `make` command line:
+If you have the **100T** version of the board, note that there is not a separate TARGET for that.   Instead, it is a _variant_ of the default TARGET.   You need to either add this on each `make` command line:
 ```
 EXTRA_LITEX_ARGS='--variant=a7-100'
 ```
+(it's important that you add that for _every_ make command, even on `make software` or `make load` commands!)
+
 OR add this in the Makefile:
 ```
 export EXTRA_LITEX_ARGS
