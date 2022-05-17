@@ -49,9 +49,11 @@ You need to hold the button down when you plug it in, to put it into loading mod
 
 ## Fomu
 
+The biggest "gotcha" is that the Fomu needs to be power cycled to place it in a state ready for programming.   The LED will be cyan colored, fading bright to dark and back, when it is ready to be programmed.  Because the Fomu is a bit difficult to remove if it's buried in your computer's USB slot, it's best to put it on an extender cable, or even better, a USB hub that has a power switch for each port.
+
 It took a bit of hacking to get CFU Playground to fit onto Fomu.   [The full story is here.](https://github.com/google/CFU-Playground/blob/main/proj/kws_micro_accel/DESIGN.md).
 
-However, due to some upstream changes, the KWS accelerator currently does **not** fit on Fomu, due to slight overuse of Logic Cells.  We expect to resolve this soon.  
+The KWS (keyword spotting) accelerator currently does fit on Fomu, although we needed to take out the single-cycle shifter and instead use and iterative shifter, so the performance may be less than was reported elsewhere.  
 
 In the meantime, you can run `proj/proj_template` or `proj/proj_template_v`, which have trivial (and unused) CFUs.
 The default pdti8 model can run in the Fomu RAM, or you can add one of these tinyML models by modifying the Makefile: `MLCOMMONS_TINY_V01_ANOMD`, `MLCOMMONS_TINY_V01_IMGC`, `MLCOMMONS_TINY_V01_KWS`.  `MLCOMMONS_TINY_V01_VWW` is too big and doesn't fit in Fomu's RAM.
@@ -63,21 +65,11 @@ make TARGET=kosagi_fomu clean
 make TARGET=kosagi_fomu TTY=/dev/ttyACM0 prog load
 ```
 
-If you see this:
-```
-FileNotFoundError: [Errno 2] No such file or directory: '/dev/ttyACM0'
-```
-just try rerunning the load:
-```
-make TARGET=kosagi_fomu load
-```
-
-
 
 ## iCEBreaker
 
 iCEBreaker also uses the "Fomu" RISC-V variant.  It is limited as to what projects and models that it can run, same as Fomu above.
-However, the KWS accelerator (`proj/kws_micro_accel`) and model **do** fit on iCEBreaker.
+The KWS accelerator (`proj/kws_micro_accel`) and model do fit on iCEBreaker.
 
 Also, the `TTY=...` option is **not** needed with iCEBreaker.
 
