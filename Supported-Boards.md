@@ -68,6 +68,8 @@ make TARGET=kosagi_fomu TTY=/dev/ttyACM0 prog load
 
 ## iCEBreaker
 
+**Recent change: LiteX has changed the name of this board from "1bitsquared_icebreaker" to just "icebreaker", so use that instead.**
+
 iCEBreaker also uses the "Fomu" RISC-V variant.  It is limited as to what projects and models that it can run, same as Fomu above.
 The KWS accelerator (`proj/kws_micro_accel`) and model do fit on iCEBreaker.
 
