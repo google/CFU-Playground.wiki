@@ -82,5 +82,5 @@ make TARGET=1bitsquared_icebreaker prog
 make TARGET=1bitsquared_icebreaker load
 ```
 
-Often you will need to hit \<enter\> to see the interactive menu.
+Often you will need to hit \<space\> to see the interactive menu.
 
